@@ -31,3 +31,5 @@ I sought guidance from Generative AI while preparing the written description of 
 - Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks<br>
+https://drive.google.com/drive/folders/1RbAsKDBqRKrfOrdOMITGYyOVV_1QpS-2?usp=sharing<br>
+
